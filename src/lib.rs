@@ -1,5 +1,10 @@
 //! threejs — backend-dispatch library.
+//!
+//! Plus a three.js scene-graph model: Object3D tree, TRS transforms,
+//! quaternion math, world-transform composition, mesh/light/camera
+//! nodes, material + geometry parameter tables.
 #![forbid(unsafe_code)]
+pub mod scene;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
