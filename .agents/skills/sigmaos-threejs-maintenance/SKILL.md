@@ -1,6 +1,6 @@
 ---
 name: sigmaos-threejs-maintenance
-description: Maintain SigmaOS-threejs (system): Three.js graphics runtime compatibility layer for SigmaOS
+description: "Maintain SigmaOS-threejs (system): Three.js graphics runtime compatibility layer for SigmaOS"
 ---
 
 # SigmaOS-threejs Maintenance & Parity Skill
