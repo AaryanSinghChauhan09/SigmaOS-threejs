@@ -4,7 +4,7 @@ Three.js graphics runtime compatibility layer for SigmaOS
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-threejs`
 - **Maturity:** Implemented
 - **Language:** rust
 
