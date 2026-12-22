@@ -3,7 +3,7 @@ name = "SigmaOS-threejs"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS threejs component - backend dispatch"
+description = "Three.js graphics runtime compatibility layer for SigmaOS"
 
 [lib]
 name = "threejs"
